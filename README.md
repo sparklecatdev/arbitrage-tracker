@@ -175,5 +175,6 @@ This is a monitoring tool, not an execution engine.
 ## Scripts
 
 - `npm run dev` starts the API and Vite UI together.
-- `npm run build` type-checks and builds the frontend.
+- `npm run build` builds the frontend in `dist/client` and the API in `dist/server`.
+- `npm start` runs the built API.
 - `npm run lint` runs ESLint.
